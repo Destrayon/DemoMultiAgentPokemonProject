@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.36301.6
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PokemonConsoleApp", "PokemonConsoleApp\PokemonConsoleApp.csproj", "{2FD17C2C-F45D-4F92-A412-6465595152FF}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebScraperAndIndexer", "src\WebScraperAndIndexer\WebScraperAndIndexer.csproj", "{9BA5D86E-3021-4818-B9AA-CF69F0CE37EE}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{2FD17C2C-F45D-4F92-A412-6465595152FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2FD17C2C-F45D-4F92-A412-6465595152FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2FD17C2C-F45D-4F92-A412-6465595152FF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9BA5D86E-3021-4818-B9AA-CF69F0CE37EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9BA5D86E-3021-4818-B9AA-CF69F0CE37EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9BA5D86E-3021-4818-B9AA-CF69F0CE37EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9BA5D86E-3021-4818-B9AA-CF69F0CE37EE}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
